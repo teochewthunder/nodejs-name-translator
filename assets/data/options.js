@@ -12,7 +12,7 @@ const options = [
         label: "Cantonese",
     },
     {
-        value: "korean",
+        value: "hangul",
         label: "Korean",
     },
     {
