@@ -48,7 +48,7 @@
         .map(x => `"${x.value}"`)
         .join(", ");
 
-        let prompt = `Return only a valid JSON object. The object should contain the following properties only: ${properties}. The value of each property should be the equivalent romanized version of the Chinese name "${name}" (without intonations) only. In the event of ambiguity, pick the first reasonable result.`;
+        let prompt = `Return only a valid JSON object. The object should contain the following properties only: ${properties}. The value of each property should be the equivalent English romanized version of the Chinese name "${name}" (without intonations) only. In the event of ambiguity, pick the first reasonable result.`;
 
         document.getElementById("pnlOverlay").style.display = "block";
             
@@ -77,7 +77,7 @@
             const transliterations = JSON.parse(data.result);
 
             const txtResult = document.getElementsByClassName("txtResult");
-            
+
             Array.from(txtResult).forEach((x) => {
             	let propName = x.id.replace("result_", "");
             	x.innerHTML = (transliterations[propName] ? transliterations[propName] : ""); 
