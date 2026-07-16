@@ -45,18 +45,16 @@ app.post("/transliterate", async (req, res) => {
 		);
 	
 		if (!response.ok) {
-	
 			const errorText = await response.text();
 	
 			return res.status(response.status).json({
 				success: false,
 				error: errorText
 			});
-	
 		}
 	
 		const data = await response.json();
-	//console.log(JSON.stringify(data,null,2));
+
 		res.json({
 			success: true,
 			result: data.output[1].content[0].text
