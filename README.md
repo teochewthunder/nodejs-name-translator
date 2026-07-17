@@ -1,4 +1,4 @@
-# nodejs-name-transliterator (TBA)
+# NodeJS Chinese Name Transliterator
 
 ## Modules
 - `npm install --save express`
